@@ -2,7 +2,8 @@ const mongoose = require("mongoose");
 
 const reviewSchema = new mongoose.Schema({
   name: String,
-  comment: String
+  comment: String,
+  rating: Number
 });
 
 const productSchema = new mongoose.Schema({
